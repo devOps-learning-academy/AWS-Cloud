@@ -13,7 +13,8 @@
   -NLB
   -GLB
 
-Failed to even complete TIER-1 components in aws and even need tp do handson for learned concepts.
+**Failed to even complete TIER-1 components in aws and even need tp do handson for learned concepts.
+**
 
 # **RESOURCE USED**
 
