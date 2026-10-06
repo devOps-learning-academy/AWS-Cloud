@@ -1,0 +1,2 @@
+- Have learned the basics
+- Do a basic hands-on -> Create alarm with ec2 cpu utilization metric
