@@ -31,3 +31,14 @@ https://nidhiashtikar.medium.com/100-most-asked-aws-interview-questions-and-answ
 https://www.linkedin.com/posts/sazamansari_aws-interview-question-ugcPost-7412570346052091904-70V5/
 
 https://appwarstechnologies.com/aws-interview-questions-and-answers/#elementor-toc__heading-anchor-0
+
+# Categories (Services):
+
+- Databases
+-
+
+# Complexitites
+
+    - Multiple services
+    - Each service takes vast amount of time
+    - No Direct resources for all categories
