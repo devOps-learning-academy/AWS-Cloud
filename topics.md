@@ -21,3 +21,13 @@ ECR - Just explore [NOT-STARTED]
 **ECS/FARGATE** - Hands-on for practical knowledge [NOT-STARTED]
 
 **EKS** - Hands-on for practical knowledge [NOT-STARTED]
+
+# INTERVIEW QUESTIONS:
+
+https://webandcrafts.com/interview-questions/aws
+
+https://nidhiashtikar.medium.com/100-most-asked-aws-interview-questions-and-answers-5c6742784e88
+
+https://www.linkedin.com/posts/sazamansari_aws-interview-question-ugcPost-7412570346052091904-70V5/
+
+https://appwarstechnologies.com/aws-interview-questions-and-answers/#elementor-toc__heading-anchor-0
