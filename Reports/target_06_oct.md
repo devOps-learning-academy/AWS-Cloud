@@ -13,6 +13,12 @@
 10. CloudTrail
 11. API Gateway
 12. Code build -> Code deploy -> Code pipeline
+
+    Best cloud demo for all devops tools PLUS (ecs & ecr)
+    https://www.youtube.com/watch?v=Oe7RlNRYEpI
+
+
+
 13. SNS-SQS
 14. EventBridge
 15. CloudFront
