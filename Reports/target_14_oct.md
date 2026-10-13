@@ -6,13 +6,13 @@
 
 ### 4. ⚡ Serverless
 
-### 5. 📨 Application Integration & Messaging
+### 5. 📨 Application Integration & Messaging (FULL)
 
 ### 6. 🚀 DevOps & CI/CD
 
-### 7. 📊 Monitoring & Observability
+### 7. 📊 Monitoring & Observability (FULL)
 
-### 8. 🔐 Security, Identity & Access
+### 8. 🔐 Security, Identity & Access (FULL)
 
 ### 9. 🗄️ Databases
 
