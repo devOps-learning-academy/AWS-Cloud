@@ -11,5 +11,6 @@
 ### Global Accelator
 
 - Understood the basic concept
+- Every boring and hard via docs reading : Do hands-on
 - How all service like loadbalancer, route53 routing policy, cloudfront, global accelators works together
 - Need practical implementations
