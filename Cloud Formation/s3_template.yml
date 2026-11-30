@@ -1,0 +1,34 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  CloudFormation template to create an S3 bucket with versioning, encryption,
+  and public access blocking.
+
+Resources:
+  MyS3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: my-secure-bucket-example-vasanth   # Must be globally unique
+      VersioningConfiguration:
+        Status: Enabled
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      Tags:
+        - Key: Environment
+          Value: Production
+        - Key: Owner
+          Value: DevOpsTeam
+
+Outputs:
+  BucketName:
+    Description: Name of the created S3 bucket
+    Value: { Ref: MyS3Bucket }
+  BucketArn:
+    Description: ARN of the created S3 bucket
+    Value: { Fn::GetAtt: [MyS3Bucket, Arn] }
