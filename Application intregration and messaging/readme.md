@@ -24,3 +24,8 @@ https://youtu.be/12CINbV4ptw
 ```python
 https://www.youtube.com/watch?v=UkRdRfo7ygw
 ```
+
+### AWS SQS
+
+- Service wise its simple but when it comes to realworld integration with other services, thats where
+  we can stands out in production experience.
